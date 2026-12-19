@@ -6,7 +6,7 @@ OpsHub is a local DevOps lab for learning how to detect a service outage, diagno
 
 ## Start here
 
-Open [the toolchain audit](docs/runbooks/local-audit.md) and work through [issue #2](https://github.com/ronnjoshua/OpsHub/issues/2). The first question is whether a successful `docker --version` tells you the Docker engine is running.
+Follow the [toolchain audit](docs/runbooks/local-audit.md) and compare your output with the [completed audit](docs/local-audit-results.md). Why can `docker --version` succeed when `docker version` reports a permission error?
 
 ## First milestones
 
